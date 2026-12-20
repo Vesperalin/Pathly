@@ -1,6 +1,6 @@
 # Pathly
 
-Pathly is a Progressive Web App (PWA) designed for mountain hiking enthusiasts to aid in obtaining the PTTK Mountain Tourist Badge (GOT). It serves as a digital companion to the official paper logbook, simplifying point calculation, tracking unique routes, and managing personalized route catalogs.
+Pathly is a web app designed for mountain hiking enthusiasts to aid in obtaining the PTTK Mountain Tourist Badge (GOT). It serves as a digital companion to the official paper logbook, simplifying point calculation, tracking unique routes, and managing personalized route catalogs.
 
 ## Table of Contents
 
