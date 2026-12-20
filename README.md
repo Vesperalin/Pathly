@@ -141,7 +141,7 @@ For more details on testing, see [TESTING.md](./TESTING.md).
 
 ## Project Status
 
-The project is currently **in development**. The immediate focus is on delivering the Minimum Viable Product (MVP) features outlined above.
+The project is currently in **MVP** state.
 
 ## License
 
